@@ -21,6 +21,7 @@ Masoud's broad research interests lie in the area of **Trustworthy and Explainab
 
 # News
 
+* **7 December 2026:** A paper "<span style='color:#BF1E8D;font-family: "Book Antiqua";'>Are We Really Validating Sparse-Autoencoder Feature Interpretations in Recommender Systems via Steering?</span>" accepted at [ECIR](https://www.ecir2027.co.uk/).
 * **14 October 2026:** I will be serving as an Area Chair for [The Web Conference (WWW) 2027](https://www2027.thewebconf.org/).
 * **31 July 2026:** A journal paper "<span style='color:#BF1E8D;font-family: "Book Antiqua";'>The Unfairness of Multifactorial Bias in Recommendation</span>" accepted at [TOIS](https://dl.acm.org/journal/TOIS).
 * **9 May 2026:** A journal paper "<span style='color:#BF1E8D;font-family: "Book Antiqua";'>Interactive Query Answering on Knowledge Graphs with Soft Entity Constraints</span>" accepted at [TMLR](https://jmlr.org/tmlr/index.html).
