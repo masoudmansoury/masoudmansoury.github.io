@@ -8,7 +8,7 @@ date: 2026-07-20
 venue: '49th international ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR), 2026'
 citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 badge: 'SIGIR'
-paperurl: ''
+paperurl: 'https://dl.acm.org/doi/pdf/10.1145/3805712.3808574'
 codeurl: ''
 dataurl: ''
 htmlurl: ''

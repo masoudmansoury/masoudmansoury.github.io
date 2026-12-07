@@ -8,7 +8,7 @@ date: 2026-06-08
 venue: 'The 34th ACM Conference on User Modeling, Adaptation and Personalization (LBR), 2026'
 citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
 badge: 'UMAP'
-paperurl: ''
+paperurl: 'https://dl.acm.org/doi/pdf/10.1145/3774935.3812713'
 codeurl: ''
 dataurl: ''
 htmlurl: ''
